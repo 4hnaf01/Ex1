@@ -1842,3 +1842,4 @@ button.btn-primary { border: 0; }
   object-fit: cover;
   border-radius: inherit;
 }
+.brand img { height: 32px; width: auto; display: block; }
