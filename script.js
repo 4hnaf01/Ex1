@@ -429,7 +429,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const url = siteUrl();
     if (navigator.share) {
       try {
-        await navigator.share({ title: document.title, text: "Take a look at my personal profile website.", url });
+        await navigator.share({ title: document.title, text: "", url });
         return;
       } catch (err) {
         if (err && err.name === "AbortError") return;      // the visitor closed the share sheet
